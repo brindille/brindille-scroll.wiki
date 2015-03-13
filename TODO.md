@@ -1,0 +1,1 @@
+- [ ] Register event without debounce
